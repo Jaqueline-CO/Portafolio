@@ -7,7 +7,7 @@ import Contacto from './pages/Contacto';
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Portafolio">
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
