@@ -1,0 +1,140 @@
+.cv {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 0 1.5rem 3rem;
+}
+
+.cv-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.cv-header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+}
+
+.cv-header h2 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 1.2rem;
+}
+
+.cv-section {
+  margin-bottom: 2.5rem;
+}
+
+.cv-section h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: var(--accent-color);
+}
+
+.cv-item {
+  margin-bottom: 1.5rem;
+}
+
+.cv-item h4 {
+  font-size: 1.05rem;
+  margin-bottom: 0.2rem;
+}
+
+.cv-date {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.6rem;
+}
+
+.cv-item ul {
+  padding-left: 1.2rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.cv-item li {
+  margin-bottom: 0.4rem;
+}
+
+.cv-item p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.cv-skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.cv-skills h4 {
+  font-size: 0.95rem;
+  margin-bottom: 0.3rem;
+  color: var(--text-color);
+}
+
+.cv-skills p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.skill-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  background-color: var(--card-bg);
+  font-size: 0.9rem;
+  white-space: nowrap;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.skill-item:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-color);
+}
+
+.skill-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+  .cv {
+    margin: 2rem auto;
+  }
+
+  .cv-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .cv-section h3 {
+    font-size: 1.1rem;
+  }
+
+  .cv-skills {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    gap: 0.5rem;
+  }
+
+  .skill-item {
+    font-size: 0.85rem;
+    padding: 0.45rem 0.8rem;
+  }
+}

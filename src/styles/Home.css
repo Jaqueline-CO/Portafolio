@@ -1,0 +1,70 @@
+.home {
+  max-width: 800px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+.home-photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1.5rem;
+  border: 3px solid var(--accent-color);
+}
+
+.home h1 {
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+}
+
+.home h2 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.home p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.home-links {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 480px) {
+  .home {
+    margin: 2.5rem auto;
+  }
+
+  .home-photo {
+    width: 120px;
+    height: 120px;
+  }
+
+  .home h1 {
+    font-size: 1.6rem;
+  }
+
+  .home h2 {
+    font-size: 1rem;
+  }
+
+  .home-links {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .home-links .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
